@@ -2,12 +2,32 @@
 
 《忍者猫党》（キャッ党忍伝てやんでえ）的非官方同人重制项目。保留 FC 原版的 11 个关卡与玩法，用独立高清像素素材重绘远景，并加入简体中文、移动端触控和重新编配的和风摇滚配乐。
 
+![桌面版：大江户第一关、弧形街机屏幕与简体中文操作面板](docs/screenshots/desktop-stage-one.png)
+
 ## 有什么不同
 
 - **画面**：提供「素材重制」「光影增强」「原版像素」三种模式。默认开启 CRT 细扫描线与轻微弧形边角，点画面下方的「街机屏幕效果」按钮即可关闭。
 - **简体中文**：网页界面、菜单、剧情对话、过场与结局均提供汉化。
 - **声音**：29 首替换音轨按原游戏曲号自动切换；循环段使用拼接，跨曲切换使用交叉淡化。保留原版攻击、跳跃等音效，关键音效响起时会压低背景音乐。
 - **触控**：手机横竖屏均有触控布局，方向键和攻击／跳跃可同时按下，推荐横屏游玩。
+
+## 游戏截图
+
+**第一关同场景对照** · 左：原版像素　右：素材重制
+
+<p align="center">
+  <img src="docs/screenshots/stage-one-classic.png" width="47%" alt="第一关：原版像素模式">
+  <img src="docs/screenshots/stage-one-remaster.png" width="47%" alt="第一关：重绘远景、建筑贴图和状态栏">
+</p>
+
+**首领战与手机横屏** · 左：CRT 扫描线与弧形边角　右：双侧触控与简体中文剧情（浏览器模拟）
+
+<p align="center">
+  <img src="docs/screenshots/boss-crt.png" width="47%" alt="首领战：CRT 扫描线与弧形边角">
+  <img src="docs/screenshots/mobile-landscape.png" width="47%" alt="手机横屏：左侧方向键、右侧攻击与跳跃键，中央显示简体中文剧情">
+</p>
+
+[查看 11 关原版与高清版对照长图](docs/screenshots/all-stages-comparison.png)
 
 ## 怎样游玩
 
